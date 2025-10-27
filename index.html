@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Styled Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>Registration Form</h1>
+  <p>Please fill out the form below and click Submit to view your results.</p>
+
+  <!-- attaching M9 file-->
+  <form action="results.html" method="GET">
+
+    <label>First Name:
+      <input type="text" name="firstname" id="firstname" required>
+    </label>
+
+    <label>Last Name:
+      <input type="text" name="lastname" id="lastname" required>
+    </label>
+
+    <label>Email:
+      <input type="email" name="email" id="email" placeholder="name@example.com" required>
+    </label>
+
+    <label>Password:
+      <input type="password" name="password" id="password" required>
+    </label>
+
+    <label>Phone Number:
+      <input type="tel" name="phone" id="phone" placeholder="+1 555 555 5555">
+    </label>
+
+    <label>Age:
+      <input type="number" name="age" id="age" min="0" max="120" step="1">
+    </label>
+
+    <label>Date of Appointment:
+      <input type="date" name="appt_date" id="appt_date">
+    </label>
+
+    <label>Choose Time:
+      <input type="time" name="appt_time" id="appt_time">
+    </label>
+
+    <label>Favorite Color:
+      <input type="color" name="fav_color" id="fav_color" value="#4f46e5">
+    </label>
+
+    <label>Your Country (start typing):
+      <input list="countries" name="country" id="country">
+      <datalist id="countries">
+        <option value="United States"></option>
+        <option value="India"></option>
+        <option value="Canada"></option>
+        <option value="Germany"></option>
+        <option value="United Kingdom"></option>
+      </datalist>
+    </label>
+
+    <fieldset>
+      <legend>Preferred Contact Method</legend>
+      <label><input type="radio" name="contact_method" value="Email" checked> Email</label>
+      <label><input type="radio" name="contact_method" value="Phone"> Phone</label>
+      <label><input type="radio" name="contact_method" value="Text"> Text</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Interests</legend>
+      <label><input type="checkbox" name="interests" value="Music"> Music</label>
+      <label><input type="checkbox" name="interests" value="Sports"> Sports</label>
+      <label><input type="checkbox" name="interests" value="Coding" checked> Coding</label>
+      <label><input type="checkbox" name="interests" value="Gaming"> Gaming</label>
+    </fieldset>
+
+    <label>Upload a Profile Picture:
+      <input type="file" name="avatar" id="avatar" accept="image/*">
+    </label>
+
+    <label>Tell us about yourself:
+      <textarea name="about" id="about" rows="4"></textarea>
+    </label>
+
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
